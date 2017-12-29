@@ -2,9 +2,10 @@
 [命令头1位][消息ID号（2位）][命令头取反][消息ID取反（2位）][包长度][数据][校验位]
 * 假定数据位1位 则最小长度为9 
 * 校验位=包长度之后含本身的数据字节之和%100。
+* 消息ID取值为随机数，保证两个连续命令不相同就可以。
 
-# 开局指令
-A.Buff[]={0XFE，pid/255，pid%255,~ Buff[0]，~ Buff[1]，~ Buff[2]，（Length=0x14）,cmd,time_out,result,num3,num4,num5,num6,num7，num8，num9,num10,num11,[校验位1]
+## 开局指令
+Buff[]={0XFE，pid/255，pid%255,~ Buff[0]，~ Buff[1]，~ Buff[2]，（Length=0x14）,cmd,time_out,result,num3,num4,num5,num6,num7，num8，num9,num10,num11,[校验位1]}
 
 * Cmd = 0x31 恒定
 * time_out:超时时间，单位秒。超过此时间未下抓，则自动下抓
