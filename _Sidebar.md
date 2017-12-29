@@ -1,6 +1,6 @@
 ## 娃娃机串口版
 
-* [API指令文档](https://github.com/onevcat/Kingfisher/wiki/Getting-Started-with-Kingfisher)
+* [API指令文档](https://github.com/xuebaodev/wawaji/wiki/%E4%B8%B2%E5%8F%A3%E7%89%88API%E6%8C%87%E4%BB%A4%E6%96%87%E6%A1%A3)
 * [安装部署指南](http://onevcat.github.io/Kingfisher/)
 
 ## 娃娃机安卓版
