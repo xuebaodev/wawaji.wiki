@@ -12,7 +12,7 @@
 
 ## 方案选择及服务器搭建
 
-* [应用服务器搭建与流媒体服务器](https://github.com/xuebaodev/wawaji/wiki)
+* [应用服务器、流媒体服务器](https://github.com/xuebaodev/wawaji/wiki)
 * [串口与独立摄像头](https://github.com/xuebaodev/wawaji/wiki)
 * [安卓RTMP推流](https://github.com/xuebaodev/wawaji/wiki)
 * [安卓第三方协议](https://github.com/xuebaodev/wawaji/wiki)
