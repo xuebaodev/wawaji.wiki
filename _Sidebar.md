@@ -5,7 +5,7 @@
 
 ## 娃娃机安卓版
 
-* [API指令文档](https://github.com/xuebaodev/wawaji/wiki)
+* [API指令文档](https://github.com/xuebaodev/wawaji/wiki/%E5%AE%89%E5%8D%93%E7%89%88API%E6%8C%87%E4%BB%A4%E6%96%87%E6%A1%A3)
 * [安装部署指南](https://github.com/xuebaodev/wawaji/wiki)
 * [配置协议文档](https://github.com/xuebaodev/wawaji/wiki)
 * [配置工具使用说明](https://github.com/xuebaodev/wawaji/wiki)
