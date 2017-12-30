@@ -14,11 +14,11 @@
 ## [指令]保存应用服务器IP地址到娃娃机主板
 <br>Buff[]={0XFE，pid/255，pid%255,~ Buff[0]，~ Buff[1]，~ Buff[2],（Length=0x0f），0x40, num1, num2, num3, num4, num5,num6,[校验位1]}
 
-## 从娃娃机读取目标IP和端口号
+## 从娃娃机读取应用服务器IP和端口
 <br>[指令]Buff[]={0XFE，pid/255，pid%255,~ Buff[0]，~ Buff[1]，~ Buff[2],（Length=0x09），0x3C,[校验位1]}
 <br>[返回]0XFE，pid/255，pid%255,~ Buff[0]，~ Buff[1]，~ Buff[2],（Length=0x015），0x3c,num1，num2，num3，num4，num5,num6,[校验位1]
 <br>Num1到num4为娃娃机接收到的IP地址，num5*256+num6为端口号
 
-## [通知]娃娃机主板发送目标端口号给安卓板
+## [通知]娃娃机主板发送应用服务器IP和端口给安卓板
 <br>Buff[]={0XFE，pid/255，pid%255,~ Buff[0]，~ Buff[1]，~ Buff[2],（Length=0x0f），0x42, num1, num2, num3, num4, num5,num6, [校验位1]} 
 <br>应用场景：当用户通过娃娃机设置了应用服务器IP地址时。安卓版收到此命令，保存并重连接到新的应用服务器
