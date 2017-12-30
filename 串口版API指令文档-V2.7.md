@@ -52,3 +52,7 @@ Buff[]={0XFE，pid/255，pid%255,~ Buff[0]，~ Buff[1]，~ Buff[2],（Length=0x0
 <br>Num2,num3为预留。目前没使用
 
 <br>例：fe 00 00 01 ff ff 0c 33 01 00 00 3e 抓到娃娃
+## 心跳包通知--请记住所有的通知回调协议都是娃娃机发出的。不要给娃娃机发所谓的心跳命令!!!
+Buff[]={0XFE，pid/255，pid%255,~ Buff[0]，~ Buff[1]，~ Buff[2],（Length=21），0x35, mac0, mac1, mac2, mac3, mac4, mac5, mac6, mac7, mac8, mac9, mac10, mac11, [校验位1]}
+
+Mac为网络模块的MAC码，每隔10秒发一次
