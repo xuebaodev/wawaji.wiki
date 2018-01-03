@@ -59,6 +59,10 @@ Buff[]={0XFE，pid/255，pid%255,~ Buff[0]，~ Buff[1]，~ Buff[2],（Length=0x0
 Buff[]={0XFE，pid/255，pid%255,~ Buff[0]，~ Buff[1]，~ Buff[2],（Length=21），0x35, mac0, mac1, mac2, mac3, mac4, mac5, mac6, mac7, mac8, mac9, mac10, mac11, [校验位1]}
 
 Mac为网络模块的MAC码，每隔10秒发一次
+特别说明 心跳包里面的MAC格式是字符串形式。即 java使用 String strMAC = new String(total_data, 8, 12);来获取。
+c语言使用 pData[20] = 0; char* pStr = pData + 8; printf("mac recv is:%s\r\n", pStr);
+即 如果MAC是:EA EB 12 23 33 44. 则mac0 = 'E' mac1='A' mac2='E' mac3='B' 以此类推。
+
 ***
 ## [通知]故障上报
 Buff[]={0XFE，pid/255，pid%255,~ Buff[0]，~ Buff[1]，~ Buff[2],（Length=0x0a），0x37, num1 [校验位1]}
