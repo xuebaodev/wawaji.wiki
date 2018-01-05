@@ -12,7 +12,7 @@
 
 ## 其他
 
-* [服务器编码,部署](https://github.com/xuebaodev/wawaji/wiki)
+* [服务器开发与部署](https://github.com/xuebaodev/wawaji/wiki)
 * [视频娃娃方案选择](https://github.com/xuebaodev/wawaji/wiki)
 
 ## 变更历史
