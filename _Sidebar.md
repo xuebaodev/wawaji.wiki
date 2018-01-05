@@ -10,13 +10,10 @@
 * [配置协议文档](https://github.com/xuebaodev/wawaji/wiki/%E9%85%8D%E7%BD%AE%E5%8D%8F%E8%AE%AE%E6%96%87%E6%A1%A3)
 * [配置工具使用说明](https://github.com/xuebaodev/wawaji/wiki)
 
-## 方案选择及服务器搭建
+## 其他
 
-* [应用服务器、流媒体服务器](https://github.com/xuebaodev/wawaji/wiki)
-* [串口与独立摄像头](https://github.com/xuebaodev/wawaji/wiki)
-* [安卓RTMP推流](https://github.com/xuebaodev/wawaji/wiki)
-* [安卓第三方协议](https://github.com/xuebaodev/wawaji/wiki)
-* [PC版方案](https://github.com/xuebaodev/wawaji/wiki)
+* [服务器编码,部署](https://github.com/xuebaodev/wawaji/wiki)
+* [视频娃娃方案选择](https://github.com/xuebaodev/wawaji/wiki)
 
 ## 变更历史
 
