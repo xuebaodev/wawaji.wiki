@@ -15,3 +15,6 @@ https://github.com/xuebaodev/wawaji/wiki/%E9%85%8D%E7%BD%AE%E5%8D%8F%E8%AE%AE%E6
 
 ## 服务器开发与部署
 https://github.com/xuebaodev/wawaji/wiki/%E6%9C%8D%E5%8A%A1%E5%99%A8%E5%BC%80%E5%8F%91%E4%B8%8E%E9%83%A8%E7%BD%B2
+
+## 网络抓娃娃方案选择
+https://github.com/xuebaodev/wawaji/wiki/%E7%BD%91%E7%BB%9C%E6%8A%93%E5%A8%83%E5%A8%83%E6%96%B9%E6%A1%88%E9%80%89%E6%8B%A9
