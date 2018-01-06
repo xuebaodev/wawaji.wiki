@@ -13,3 +13,5 @@ https://github.com/xuebaodev/wawaji/wiki/%E5%AE%89%E5%8D%93%E7%89%88%E5%A8%83%E5
 ## 安卓版配置协议文档[可选。也可以使用我们现有的配置工具]
 https://github.com/xuebaodev/wawaji/wiki/%E9%85%8D%E7%BD%AE%E5%8D%8F%E8%AE%AE%E6%96%87%E6%A1%A3
 
+## 服务器开发与部署
+https://github.com/xuebaodev/wawaji/wiki/%E6%9C%8D%E5%8A%A1%E5%99%A8%E5%BC%80%E5%8F%91%E4%B8%8E%E9%83%A8%E7%BD%B2
