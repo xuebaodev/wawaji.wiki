@@ -1,3 +1,6 @@
+## 常见问题集锦
+https://github.com/xuebaodev/wawaji/wiki/%E5%B8%B8%E8%A7%81%E9%97%AE%E9%A2%98%E9%9B%86%E9%94%A6
+
 ## 串口版API指令文档
 https://github.com/xuebaodev/wawaji/wiki/%E4%B8%B2%E5%8F%A3%E7%89%88API%E6%8C%87%E4%BB%A4%E6%96%87%E6%A1%A3
 
