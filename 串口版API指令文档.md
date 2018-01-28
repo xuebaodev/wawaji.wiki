@@ -44,7 +44,7 @@ Num2,num3:表示步长时间=num2+num3*256（毫秒）表示此信号会令娃�
 
 <br>例:fe 00 00 01 ff ff 0c 32 00 88 19 17  往外移动指令
 
-<br>使用方法详见SimpleClient的代码。 只需要按钮按下的时候，发送一次对应的指令。 按钮抬起的时候，发送一次fe XX XX 01 XX XX 0c 32 05 XX 即可！
+<br>使用方法详见SimpleClient的代码。 只需要按钮按下的时候，发送一次对应的指令。 按钮抬起的时候，发送一次fe XX XX 01 XX XX 0c 32 05 XX ...(XX的部分 请按协议规则填充 ...则需要您自行补全) 即可！
 ***
 ## [通知]游戏结束
 Buff[]={0XFE，pid/255，pid%255,~ Buff[0]，~ Buff[1]，~ Buff[2],（Length=0x0c），0x33, Num1, Num2, Num3, [校验位1]}
