@@ -55,7 +55,7 @@ Buff[]={0XFE，pid/255，pid%255,~ Buff[0]，~ Buff[1]，~ Buff[2],（Length=
 
 ==================================
 板型1(如下图)
-![板型1](https://www.snowstormdoll.cn/images/androidboard.png)
+![板型1](https://www.snowstormdoll.cn/images/androidborard.jpg)
 
 ## 功能特性与说明
 
