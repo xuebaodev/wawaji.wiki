@@ -65,18 +65,19 @@ Buff[]={0XFE，pid/255，pid%255,~ Buff[0]，~ Buff[1]，~ Buff[2],（Length=
 * 4.前置摄像头的除了索引不一样，其他的都跟后置摄像头一样（不用镜像）
 * 5.静默安装接口
 关于静默安装，我们在系统中添加了广播，要安装时你们程序发送广播，广播参数是要安装apk的路径，系统接收后开始安装，安装完成后系统自动重启，示例代码如下。
-`Intent intent=new Intent();
-
+```
+Intent intent=new Intent();
 intent.setAction("ACTION_UPDATE_START");
-
 intent.putExtra("path","/storage/usbhost1/game.apk");
+sendBroadcast(intent,null);
 
-sendBroadcast(intent,null);`
+```
 * 6.重启命令
-`Intent intent=new Intent();
-
+```
+Intent intent=new Intent();
 intent.setAction("ACTION_RK_REBOOT");
+sendBroadcast(intent,null);
 
-sendBroadcast(intent,null);`
+```
 
 * 7.默认的VGA显示输出分辨率为1280*720.可以在设置-显示里面调。
