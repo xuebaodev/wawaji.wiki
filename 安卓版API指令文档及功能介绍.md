@@ -53,6 +53,22 @@ Buff[]={0XFE，pid/255，pid%255,~ Buff[0]，~ Buff[1]，~ Buff[2],（Length=
 
 * index :1表示第一路摄像头 2表示第二路摄像头
 
+### [通知]当等待20秒没有收到服务器过来的数据时，娃娃机会主动发送0x92查询当前网络连接的状态。
+Buff[]={0XFE，pid/255，pid%255,~ Buff[0]，~ Buff[1]，~ Buff[2],（Length=0x09），0x92, [校验位1]} 
+<br>所以各位做服务器端的大佬，请在接收到娃娃机心跳指令时，也返回给它一个心跳包，可以是照原样返回，避免长时无通信触发0x92查询。当收到0x92查询时，必须发送0x92回应，3秒内收不到0x92回应，则娃娃机会强制关闭当前的socket并启用重连机制。
+
+### [命令]可以在机器长时空闲或无玩家观看时，服务器发送0x93过来使推流停止或降低码率。降低带宽占用。当有玩家进入观看或玩游戏时，可以发送0x93设置高清视频质量或重新启用推流。
+Buff[]={0XFE，pid/255，pid%255,~ Buff[0]，~ Buff[1]，~ Buff[2],（Length=0x0C），0x93, onOff,bitRate_l,bitRate_h [校验位1]}
+* onOff  0 不推    1 推流
+* bitRate_l,bitRate_h  码率= bitRate_l + bitRate_h * 256   	 0 使用原来配置     非0 应用新码率  （一定要大于20，推荐50起）
+
+娃娃机回应
+Buff[]={0XFE，pid/255，pid%255,~ Buff[0]，~ Buff[1]，~ Buff[2],（Length=0x0D），0x93, onOff,bitRate_l,bitRate_h,result [校验位1]}
+* onOff  0 不推    1 推流
+* bitRate_l,bitRate_h  码率= bitRate_l + bitRate_h * 256   	机器当前使用的码率
+* result   是否应用成功  收到指令可以立马返回成功  当失败时  可以重新发送一条结果失败的指令
+
+
 ==================================<br>
 板型1(如下图)
 ![板型1](https://www.snowstormdoll.cn/images/androidborard.jpg)
