@@ -10,7 +10,7 @@
 * 而回调，返回，或通知，都是娃娃机发出的，外部设备需要处理这些数据。无需应答给娃娃机。
 
 ## [指令]开局游戏
-Buff[]={0XFE，pid/255，pid%255,~ Buff[0]，~ Buff[1]，~ Buff[2]，（Length=0x14）,cmd,time_out,result,num3,num4,num5,num6,num7，num8，num9,num10,num11,[校验位1]}
+Buff[]={0XFE，pid/256，pid%256,~ Buff[0]，~ Buff[1]，~ Buff[2]，（Length=0x14）,cmd,time_out,result,num3,num4,num5,num6,num7，num8，num9,num10,num11,[校验位1]}
 
 * Cmd = 0x31 恒定
 * time_out:超时时间，单位秒。超过此时间未下抓，则自动下抓
@@ -31,7 +31,7 @@ Buff[]={0XFE，pid/255，pid%255,~ Buff[0]，~ Buff[1]，~ Buff[2]，（Length=0
 
 ***
 ## [指令]控制电机(也就是操作指令)
-Buff[]={0XFE，pid/255，pid%255,~ Buff[0]，~ Buff[1]，~ Buff[2],（Length=0x0c），0x32, Num1, Num2, Num3, [校验位1]}
+Buff[]={0XFE，pid/256，pid%256,~ Buff[0]，~ Buff[1]，~ Buff[2],（Length=0x0c），0x32, Num1, Num2, Num3, [校验位1]}
 <br>Num1： 
 * 0 往外移动(假定玩家站在娃娃机面前，则爪子朝玩家方向移动) 
 * 1 往里
@@ -47,7 +47,7 @@ Num2,num3:表示步长时间=num2+num3*256（毫秒）表示此信号会令娃�
 <br>使用方法详见SimpleClient的代码。 只需要按钮按下的时候，发送一次对应的指令。 按钮抬起的时候，发送一次fe XX XX 01 XX XX 0c 32 05 XX ...(XX的部分 请按协议规则填充 ...则需要您自行补全) 即可！
 ***
 ## [通知]游戏结束
-Buff[]={0XFE，pid/255，pid%255,~ Buff[0]，~ Buff[1]，~ Buff[2],（Length=0x0c），0x33, Num1, Num2, Num3, [校验位1]}
+Buff[]={0XFE，pid/256，pid%256,~ Buff[0]，~ Buff[1]，~ Buff[2],（Length=0x0c），0x33, Num1, Num2, Num3, [校验位1]}
 <br>Num1:
 *  1表示抓到娃娃了
 *  0表示没抓到娃娃
@@ -56,7 +56,7 @@ Buff[]={0XFE，pid/255，pid%255,~ Buff[0]，~ Buff[1]，~ Buff[2],（Length=0x0
 <br>例：fe 00 00 01 ff ff 0c 33 01 00 00 3e 抓到娃娃
 ***
 ## [通知]心跳包
-Buff[]={0XFE，pid/255，pid%255,~ Buff[0]，~ Buff[1]，~ Buff[2],（Length=21），0x35, mac0, mac1, mac2, mac3, mac4, mac5, mac6, mac7, mac8, mac9, mac10, mac11, [校验位1]}
+Buff[]={0XFE，pid/256，pid%256,~ Buff[0]，~ Buff[1]，~ Buff[2],（Length=21），0x35, mac0, mac1, mac2, mac3, mac4, mac5, mac6, mac7, mac8, mac9, mac10, mac11, [校验位1]}
 
 Mac为网络模块的MAC码，每隔10秒发一次
 <br>特别说明 心跳包里面的MAC格式是字符串形式。
@@ -66,7 +66,7 @@ Mac为网络模块的MAC码，每隔10秒发一次
 
 ***
 ## [通知]故障上报
-Buff[]={0XFE，pid/255，pid%255,~ Buff[0]，~ Buff[1]，~ Buff[2],（Length=0x0a），0x37, num1 [校验位1]}
+Buff[]={0XFE，pid/256，pid%256,~ Buff[0]，~ Buff[1]，~ Buff[2],（Length=0x0a），0x37, num1 [校验位1]}
 <br>Num1:  
 *  101 上下电机故障或者天车未接或者上升微动故障
 *  103 左右移动电机故障
@@ -82,7 +82,7 @@ Buff[]={0XFE，pid/255，pid%255,~ Buff[0]，~ Buff[1]，~ Buff[2],（Length=0x0
 ***
 ## 可选功能：查询娃娃机状态
 ### [指令]查询
-<br>Buff[]={0XFE，pid/255，pid%255,~ Buff[0]，~ Buff[1]，~ Buff[2],（Length=0x09），0x34, [校验位1]}
+<br>Buff[]={0XFE，pid/256，pid%256,~ Buff[0]，~ Buff[1]，~ Buff[2],（Length=0x09），0x34, [校验位1]}
 <br>例子：fe 00 00 01 ff ff 09 34  3d 
 
 ### [返回]查询结果
@@ -96,10 +96,10 @@ Buff[]={0XFE，pid/255，pid%255,~ Buff[0]，~ Buff[1]，~ Buff[2],（Length=0x0
 ***
 ## 可选功能：主动查询娃娃机游戏结果
 ### [指令]查询
-<br>Buff[]={0XFE，pid/255，pid%255,~ Buff[0]，~ Buff[1]，~ Buff[2],（Length=0x09），0x3E, [校验位1]}
+<br>Buff[]={0XFE，pid/256，pid%256,~ Buff[0]，~ Buff[1]，~ Buff[2],（Length=0x09），0x3E, [校验位1]}
 
 ### [返回]查询结果
-<br>0XFE，pid/255，pid%255,~ Buff[0]，~ Buff[1]，~ Buff[2],（Length=0x0B），0x3E,num1，num2, [校验位1]
+<br>0XFE，pid/256，pid%256,~ Buff[0]，~ Buff[1]，~ Buff[2],（Length=0x0B），0x3E,num1，num2, [校验位1]
 *  Num1表示机器状态，0表示空闲，1和2表示有客人正在玩机器，其它表示有故障，故障代码看 ** [通知]故障上报 ** 
 *  Num2表示中奖结果，中奖了（抓到娃娃了）为1，没抓到为0
 
@@ -107,13 +107,13 @@ Buff[]={0XFE，pid/255，pid%255,~ Buff[0]，~ Buff[1]，~ Buff[2],（Length=0x0
 
 ***
 ## 可选功能：[指令]关闭心跳包
-<br>Buff[]={0XFE，pid/255，pid%255,~ Buff[0]，~ Buff[1]，~ Buff[2],（Length=9），0x36, [校验位1]}
+<br>Buff[]={0XFE，pid/256，pid%256,~ Buff[0]，~ Buff[1]，~ Buff[2],（Length=9），0x36, [校验位1]}
 <br>例子：fe 00 00 01 ff ff 09 36 3f
 <br>主板每次开机后都会默认有心跳包命令，如果主板接收到此命令，自动关闭心跳包
 
 ***
 ## 可选功能：[指令]复位娃娃机
-<br>Buff[]={0XFE，pid/255，pid%255,~ Buff[0]，~ Buff[1]，~ Buff[2],（Length=0x09），0x38,[校验位1]}
+<br>Buff[]={0XFE，pid/256，pid%256,~ Buff[0]，~ Buff[1]，~ Buff[2],（Length=0x09），0x38,[校验位1]}
 
 ***
 3.8以后的娃娃机主板才有这个功能.更低版本，需要自行查询以便确定是否支持。
