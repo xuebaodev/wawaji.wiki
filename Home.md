@@ -4,6 +4,9 @@ https://github.com/xuebaodev/wawaji/wiki/%E5%B8%B8%E8%A7%81%E9%97%AE%E9%A2%98%E9
 ## 娃娃机API指令文档
 https://github.com/xuebaodev/wawaji/wiki/%E4%B8%B2%E5%8F%A3%E7%89%88API%E6%8C%87%E4%BB%A4%E6%96%87%E6%A1%A3
 
+## Claw machine Program API Document
+https://github.com/xuebaodev/wawaji/wiki/Claw-machine-Program-API
+
 ## 串口版娃娃机安装部署指南
 https://github.com/xuebaodev/wawaji/wiki/%E4%B8%B2%E5%8F%A3%E7%89%88%E5%A8%83%E5%A8%83%E6%9C%BA%E5%AE%89%E8%A3%85%E9%83%A8%E7%BD%B2%E6%8C%87%E5%8D%97
 
